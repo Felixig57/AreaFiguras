@@ -1,0 +1,125 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <!-- Título -->
+    <TextView
+        android:id="@+id/titulo"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Área de figuras"
+        android:textSize="26sp"
+        android:textStyle="bold"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        android:layout_marginTop="40dp"/>
+
+    <!-- Subtítulo -->
+    <TextView
+        android:id="@+id/subtitulo"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Selecciona tu figura"
+        android:textSize="18sp"
+        app:layout_constraintTop_toBottomOf="@id/titulo"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        android:layout_marginTop="12dp"/>
+
+    <!-- Grid de botones -->
+    <GridLayout
+        android:layout_width="363dp"
+        android:layout_height="567dp"
+        android:layout_marginStart="24dp"
+        android:layout_marginTop="32dp"
+        android:layout_marginEnd="24dp"
+        android:columnCount="2"
+        android:useDefaultMargins="false"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/subtitulo">
+
+        <!-- Triángulo -->
+        <ImageButton
+            android:id="@+id/btnTriangulo"
+            android:layout_width="0dp"
+            android:layout_height="140dp"
+            android:layout_rowWeight="1"
+            android:layout_columnWeight="1"
+            android:layout_margin="10dp"
+            android:background="@android:color/transparent"
+            android:contentDescription="Triángulo"
+            android:scaleType="fitCenter"
+            android:src="@drawable/triangulo" />
+
+        <!-- Cuadrado -->
+        <ImageButton
+            android:id="@+id/btnCuadrado"
+            android:layout_width="0dp"
+            android:layout_height="140dp"
+            android:layout_rowWeight="1"
+            android:layout_columnWeight="1"
+            android:layout_margin="10dp"
+            android:background="@android:color/transparent"
+            android:contentDescription="Cuadrado"
+            android:scaleType="fitCenter"
+            android:src="@drawable/cuadrado" />
+
+        <!-- Círculo -->
+        <ImageButton
+            android:id="@+id/btnCirculo"
+            android:layout_width="0dp"
+            android:layout_height="140dp"
+            android:layout_rowWeight="1"
+            android:layout_columnWeight="1"
+            android:layout_margin="10dp"
+            android:background="@android:color/transparent"
+            android:contentDescription="Círculo"
+            android:scaleType="fitCenter"
+            android:src="@drawable/circulo" />
+
+        <!-- Rectángulo -->
+        <ImageButton
+            android:id="@+id/btnRectangulo"
+            android:layout_width="0dp"
+            android:layout_height="140dp"
+            android:layout_rowWeight="1"
+            android:layout_columnWeight="1"
+            android:layout_margin="10dp"
+            android:background="@android:color/transparent"
+            android:contentDescription="Rectángulo"
+            android:scaleType="fitCenter"
+            android:src="@drawable/rectangulo" />
+        <!-- Rombo -->
+        <ImageButton
+            android:id="@+id/btnRombo"
+            android:layout_width="0dp"
+            android:layout_height="140dp"
+            android:layout_rowWeight="1"
+            android:layout_columnWeight="1"
+            android:layout_margin="10dp"
+            android:background="@android:color/transparent"
+            android:contentDescription="rombo"
+            android:scaleType="fitCenter"
+            android:src="@drawable/rombo" />
+        <!-- Trapecio -->
+        <ImageButton
+            android:id="@+id/btnTrapecio"
+            android:layout_width="0dp"
+            android:layout_height="140dp"
+            android:layout_rowWeight="1"
+            android:layout_columnWeight="1"
+            android:layout_margin="10dp"
+            android:background="@android:color/transparent"
+            android:contentDescription="trapecio"
+            android:scaleType="fitCenter"
+            android:src="@drawable/trapecio" />
+
+    </GridLayout>
+
+</androidx.constraintlayout.widget.ConstraintLayout>
